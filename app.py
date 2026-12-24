@@ -1,4 +1,5 @@
 # This is a sample py file to execute Linter
+# EDIT ATTEMPT 2
 
 from flask import Flask, render_template
 app = Flask(__name__)
